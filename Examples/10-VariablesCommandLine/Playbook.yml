@@ -1,0 +1,7 @@
+---
+- name: Variables from the command line
+  hosts: all
+  tasks:
+    - name: Print variable
+      debug:
+        msg: "{{ example_var }}"
